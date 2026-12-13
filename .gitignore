@@ -1,0 +1,8 @@
+.venv/
+.streamlit/secrets.toml
+.env
+__pycache__/
+*.pyc
+data/smartbudget.db
+data/raw/
+data/clean/
